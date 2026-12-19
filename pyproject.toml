@@ -1,0 +1,12 @@
+[project]
+name = "myshell"
+version = "0.1.0"
+description = "A Unix shell in Python: pipes, redirection, job control, expansion"
+requires-python = ">=3.10"
+readme = "README.md"
+
+[project.scripts]
+myshell = "myshell.__main__:main"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
